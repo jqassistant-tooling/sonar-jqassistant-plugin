@@ -3,12 +3,12 @@
   <context>
     <build>
       <name>Sonar jQAssistant Plugin</name>
-      <timestamp>2026-12-01T13:00:39.202Z</timestamp>
+      <timestamp>2026-12-03T13:30:20.561Z</timestamp>
       <properties></properties>
     </build>
   </context>
-  <group id="jqassistant-tooling:Default" date="2026-12-01T13:01:02">
-    <group id="jqassistant-tooling-package:Default" date="2026-12-01T13:01:02">
+  <group id="jqassistant-tooling:Default" date="2026-12-03T13:30:43">
+    <group id="jqassistant-tooling-package:Default" date="2026-12-03T13:30:43">
       <concept id="jqassistant-tooling-maven:ParentProject" abstract="false">
         <description>Labels all Maven projects which declare "org.jqassistant.tooling.common:parent" as parent module with "Parent".</description>
         <result>
@@ -31,7 +31,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="4">info</severity>
-        <duration>161</duration>
+        <duration>197</duration>
       </concept>
       <constraint id="jqassistant-tooling-package:PackagesMustHaveGroupIdPrefix">
         <description>All package names used in a Maven project must start with the groupId.</description>
@@ -41,14 +41,14 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>218</duration>
+        <duration>228</duration>
         <required-concept id="jqassistant-tooling-maven:ParentProject">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>592</duration>
+      <duration>642</duration>
     </group>
-    <group id="jqassistant-tooling-maven:Default" date="2026-12-01T13:01:03">
+    <group id="jqassistant-tooling-maven:Default" date="2026-12-03T13:30:44">
       <constraint id="jqassistant-tooling-maven:GroupId">
         <description>The groupId for jQAssistant tooling Maven projects must follow the pattern 'org.jqassistant.tooling.&lt;project&gt;'.</description>
         <verificationResult>
@@ -57,7 +57,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>79</duration>
+        <duration>69</duration>
       </constraint>
       <constraint id="jqassistant-tooling-maven:MavenModulesMustUseParentGroupId">
         <description>All Maven projects must define the same groupId as the parent of the tooling project.</description>
@@ -67,7 +67,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>105</duration>
+        <duration>96</duration>
         <required-concept id="jqassistant-tooling-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -80,7 +80,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>91</duration>
+        <duration>89</duration>
         <required-concept id="jqassistant-tooling-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -93,7 +93,7 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>122</duration>
+        <duration>106</duration>
         <required-concept id="jqassistant-tooling-maven:ParentProject">
           <status>success</status>
         </required-concept>
@@ -106,13 +106,13 @@
         </verificationResult>
         <status>success</status>
         <severity level="2">major</severity>
-        <duration>181</duration>
+        <duration>184</duration>
         <required-concept id="jqassistant-tooling-maven:ParentProject">
           <status>success</status>
         </required-concept>
       </constraint>
-      <duration>618</duration>
+      <duration>586</duration>
     </group>
-    <duration>620</duration>
+    <duration>589</duration>
   </group>
 </jqassistant-report>
